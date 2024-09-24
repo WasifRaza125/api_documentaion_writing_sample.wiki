@@ -23,6 +23,40 @@ What you can expect as a response
 What can one do using this particular API? 
 As a developer using a stripe API, you can:
 - Check a balance on credit cards
-- Create charges
-- Create different events
 
+### Balance
+You can use the balance request to find out the available amount on the credit card. 
+
+`GET` Operation is possible only for this request. End-point for this operation: 
+
+`{{baseUrl}}/v1/balance`
+
+#### Responses
+
+Response code `200: OK`
+
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "gbp",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "gbp",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `]`
+`}`
+
+#### Parameters
+parameter1 - this is when you should use it; type (integer etc); optional/mandatory; do we have prefixed values; enter an example
